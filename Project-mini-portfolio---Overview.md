@@ -1,6 +1,6 @@
-# Enhancements on enhancements
+## Enhancements on enhancements
 
-## Collecting emojinality's sequential descriptive documentation
+### Collecting emojinality's sequential descriptive documentation
 
 Looking back through an analysis of previous versions, along with access to those fully-functioning examples, reveals the thought processes and decisions that led to the project's current state.
 
