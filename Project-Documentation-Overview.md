@@ -11,4 +11,4 @@ Each case study includes:
 
 The resulting exhibits provide a historical view into the creative enhancement of the project as development progresses.
 
-More significantly, they also clarify the rational approach and methods its developer continues evolving while creatively enhancing their overall knowledge and skill set.
+More significantly, they also clarify the rational approach and methods I continue evolving while creatively enhancing my overall knowledge and skill set.
