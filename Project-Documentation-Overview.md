@@ -7,7 +7,7 @@ Looking back through an analysis of previous versions, along with access to thos
 Each case study includes:
 - A linked reference to its version tag's commit (quick access to that version's diffs and codebase)
 - Screen captures and detailed descriptions of important aspects of that version
-- A link to that working version (?? either as successively saved directories in this repo, or as a citation to a Wayback Machine copy)
+- A link to that working version (citation to a Wayback Machine copy, or if that should fail, as successively saved directories in this repo)
 
 The resulting exhibits provide a historical view into the creative enhancement of the project as development progresses.
 
